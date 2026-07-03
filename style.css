@@ -1,0 +1,21 @@
+body {
+    color: rgb(0, 255, 247);
+    margin: 2px;
+}
+
+h1 {
+    color: green;
+    font-style: italic;
+}
+
+p {
+    border: 10px;
+    border-color: rgba(6, 235, 132, 0.919);
+
+}
+
+* {
+    background-color: rgba(252, 0, 0, 0.347);
+    padding: 2px;
+    margin: 10px;
+}
